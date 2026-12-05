@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qol-lab-media.github.io/sitemap.xml
