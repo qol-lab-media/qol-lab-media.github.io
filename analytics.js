@@ -10,7 +10,7 @@
 (function () {
   'use strict';
 
-  var GA_MEASUREMENT_ID = '';
+  var GA_MEASUREMENT_ID = 'G-76HNGM95JJ';
 
   if (!GA_MEASUREMENT_ID) {
     return;
