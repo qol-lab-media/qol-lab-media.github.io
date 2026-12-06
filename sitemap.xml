@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://qol-lab-media.github.io/</loc>
-    <lastmod>2026-12-06T08:25:55+09:00</lastmod>
+    <lastmod>2026-12-06T08:25:57+09:00</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -363,6 +363,11 @@
   <url>
     <loc>https://qol-lab-media.github.io/furusato-daily-necessities-10.html</loc>
     <lastmod>2026-11-17T07:49:04+09:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://qol-lab-media.github.io/furusato-dessert-cake-ice-10.html</loc>
+    <lastmod>2026-12-06T12:16:11+09:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -886,6 +891,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://qol-lab-media.github.io/smart-mirror-vanity-makeup-10.html</loc>
+    <lastmod>2026-12-06T12:16:11+09:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://qol-lab-media.github.io/smart-ring-sleep-earplugs-10.html</loc>
     <lastmod>2026-12-04T12:16:42+09:00</lastmod>
     <priority>0.7</priority>
@@ -1013,6 +1023,11 @@
   <url>
     <loc>https://qol-lab-media.github.io/winter-body-hand-care-10.html</loc>
     <lastmod>2026-11-17T07:49:04+09:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://qol-lab-media.github.io/winter-car-battery-jumpstarter-10.html</loc>
+    <lastmod>2026-12-06T12:16:11+09:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
